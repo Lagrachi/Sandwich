@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandwich Builder</title>
+    <link rel="stylesheet" href="style.css">   
+</head>
+<body>
+
+    <h1>🥪 Sandwich Builder</h1>
+
+    <main class="conteneur">
+
+        <!-- Liste des ingrédients -->
+        <section id="ingredients">
+            <h2>Ingrédients</h2>
+
+            <ul>
+
+                <!-- Pain -->
+                <li data-name="Pain">   
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Pain"> 
+                        <title>Pain</title>
+                        <g stroke="#1f2b24" stroke-width="2.5" stroke-linejoin="round" fill="#d99a4a"> 
+                            <path d="M6 22 C6 4 58 4 58 22 Z"/> 
+                            <rect x="6" y="26" width="52" height="9" rx="4.5"/> 
+                        </g>
+                        <g fill="#f6e2b8">
+                            <circle cx="22" cy="14" r="1.8"/>
+                            <circle cx="32" cy="10" r="1.8"/>
+                            <circle cx="42" cy="14" r="1.8"/>
+                        </g>
+                    </svg>
+
+                    <span class="nom">Pain</span> 
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Salade -->
+                <li data-name="Salade">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Salade">
+                        <title>Salade</title>
+                        <path d="M5 24 Q11 10 17 24 T29 24 T41 24 T53 24 T59 24" fill="none" stroke="#6fbb4a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M5 24 Q11 10 17 24 T29 24 T41 24 T53 24 T59 24" fill="none" stroke="#4f9a32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+
+                    <span class="nom">Salade</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+<!-- Frites -->
+<li data-name="Frites">
+    <svg viewBox="0 0 64 40" role="img" aria-label="Frites">
+        <title>Frites</title>
+
+        <g stroke="#1f2b24" stroke-width="2" stroke-linejoin="round">
+            <path d="M15 12 L19 4 L25 12 L29 3 L35 12 L40 4 L45 13"
+                  fill="#f5c542"/>
+            <path d="M12 13 L18 35 L46 35 L52 13 Z"
+                  fill="#d94332"/>
+        </g>
+
+        <g stroke="#b47a20" stroke-width="1.5" fill="#f5c542">
+            <rect x="18" y="5" width="6" height="16" rx="2"/>
+            <rect x="27" y="2" width="6" height="19" rx="2"/>
+            <rect x="36" y="5" width="6" height="16" rx="2"/>
+            <rect x="44" y="7" width="5" height="14" rx="2"/>
+        </g>
+    </svg>
+
+    <span class="nom">Frites</span>
+
+    <div class="commandes">
+        <button type="button" class="moins">-</button>
+        <span class="quantite">0</span>
+        <button type="button" class="plus">+</button>
+    </div>
+</li>
+                <!-- Tomate -->
+                <li data-name="Tomate">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Tomate">
+                        <title>Tomate</title>
+                        <g stroke="#1f2b24" stroke-width="2.5">
+                            <circle cx="32" cy="20" r="16" fill="#c8381e"/>
+                        </g>
+                        <circle cx="32" cy="20" r="9" fill="#e8705a"/>
+                        <circle cx="32" cy="20" r="2.5" fill="#f6d9a0"/>
+                    </svg>
+
+                    <span class="nom">Tomate</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Fromage -->
+                <li data-name="Fromage">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Fromage">
+                        <title>Fromage</title>
+                        <g stroke="#1f2b24" stroke-width="2.5">
+                            <circle cx="32" cy="20" r="16" fill="#e8b923"/>
+                        </g>
+                        <g fill="#c99a12">
+                            <circle cx="26" cy="15" r="3"/>
+                            <circle cx="38" cy="22" r="3.5"/>
+                            <circle cx="28" cy="27" r="2"/>
+                            <circle cx="40" cy="12" r="1.8"/>
+                        </g>
+                    </svg>
+
+                    <span class="nom">Fromage</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Poulet -->
+                <li data-name="Poulet">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Poulet">
+                        <title>Poulet</title>
+                        <g stroke="#1f2b24" stroke-width="2.5">
+                            <rect x="6" y="12" width="52" height="16" rx="8" fill="#e0a65a"/>
+                        </g>
+                        <path d="M16 20 H24 M30 18 H40 M44 22 H50" stroke="#f3cf94" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+
+                    <span class="nom">Poulet</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Viande -->
+                <li data-name="Viande">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Viande">
+                        <title>Viande</title>
+                        <g stroke="#1f2b24" stroke-width="2.5">
+                            <rect x="6" y="12" width="52" height="16" rx="8" fill="#7a3b27"/>
+                        </g>
+                        <path d="M16 20 H24 M30 18 H40 M44 22 H50" stroke="#a5624a" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+
+                    <span class="nom">Viande</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Mayonnaise -->
+                <li data-name="Mayonnaise">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Sauce mayonnaise">
+                        <title>Sauce mayonnaise</title>
+                        <g stroke="#1f2b24" stroke-width="2.5" stroke-linejoin="round">
+                            <path d="M32 4 C32 4 20 18 20 25 A12 12 0 0 0 44 25 C44 18 32 4 32 4 Z" fill="#fff6dc"/>
+                        </g>
+                    </svg>
+
+                    <span class="nom">Mayonnaise</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Ketchup -->
+                <li data-name="Ketchup">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Sauce ketchup">
+                        <title>Sauce ketchup</title>
+                        <g stroke="#1f2b24" stroke-width="2.5" stroke-linejoin="round">
+                            <path d="M32 4 C32 4 20 18 20 25 A12 12 0 0 0 44 25 C44 18 32 4 32 4 Z" fill="#c8381e"/>
+                        </g>
+                    </svg>
+
+                    <span class="nom">Ketchup</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+                <!-- Oignons -->
+                <li data-name="Oignons">
+                    <svg viewBox="0 0 64 40" role="img" aria-label="Oignons">
+                        <title>Oignons</title>
+                        <g stroke="#1f2b24" stroke-width="2.5">
+                            <circle cx="32" cy="20" r="15" fill="#e6d3ec"/>
+                            <circle cx="32" cy="20" r="8" fill="#ffffff"/>
+                        </g>
+                    </svg>
+
+                    <span class="nom">Oignons</span>
+                    <div class="commandes">
+                        <button type="button" class="moins">-</button>
+                        <span class="quantite">0</span>
+                        <button type="button" class="plus">+</button>
+                    </div>
+                </li>
+
+            </ul>
+        </section>
+
+        <!-- Visualisation du sandwich -->
+        <section id="sandwich">
+            <h2>Mon sandwich</h2>
+
+            <div id="visualisation"> <!--Contient les différentes parties du sandwich.-->
+                <div class="pain-haut"></div>
+                <div id="couches"></div>
+                <div class="pain-bas"></div> <!--Reçoit les dessins des ingrédients sélectionnés.-->
+            </div>
+
+            <p id="message"><!--Ajoutez des ingrédients pour créer votre sandwich -->
+        </section>
+
+        <!-- Résumé -->
+        <section id="resume">
+            <h2>Ma liste d'ingrédients :</h2>
+
+            <ul id="liste-selection">
+                <li>Aucun ingrédient sélectionné</li>
+            </ul>
+
+            <button type="button" id="reset">Réinitialiser</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+    
+
+</body>
+</html>
